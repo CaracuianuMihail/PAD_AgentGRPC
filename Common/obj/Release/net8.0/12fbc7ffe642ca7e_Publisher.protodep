@@ -1,0 +1,2 @@
+obj\Release\net8.0\Protos/Publisher.cs \
+obj\Release\net8.0\Protos/PublisherGrpc.cs: Protos/Publisher.proto

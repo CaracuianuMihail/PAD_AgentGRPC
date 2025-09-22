@@ -1,0 +1,19 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "GrpcAgent";
+
+package GrpcAgent;
+
+service Publisher {
+  rpc PublishMessage (PublishRequest) returns (PublisherReply);
+}
+
+// The request message containing the user's name.
+message PublishRequest {
+  string content = 1;
+}
+
+// The response message containing the greetings.
+message PublisherReply {
+  bool isSuccess = 1;
+}

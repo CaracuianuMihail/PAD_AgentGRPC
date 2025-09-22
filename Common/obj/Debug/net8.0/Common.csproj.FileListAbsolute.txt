@@ -1,0 +1,13 @@
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\bin\Debug\net8.0\Common.deps.json
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\bin\Debug\net8.0\Common.dll
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\bin\Debug\net8.0\Common.pdb
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.csproj.AssemblyReference.cache
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.sourcelink.json
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.dll
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\refint\Common.dll
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\Common.pdb
+D:\UTM\Anul IV\PAD\Lab_1\GRPC\Common\obj\Debug\net8.0\ref\Common.dll
